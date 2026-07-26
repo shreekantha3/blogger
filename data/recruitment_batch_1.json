@@ -1,0 +1,29 @@
+{
+  "posts": [
+    {
+      "title": "IISc Recruitment 2026: 5 Program Assistant Posts Apply Online",
+      "content_file": "articles/iisc-recruitment-2026-program-assistant-posts.html",
+      "labels": ["recruitment", "iisc", "program-assistant", "bangalore", "2026"]
+    },
+    {
+      "title": "IRCON Recruitment 2026: 4 Manager Posts Walk-in Interview",
+      "content_file": "articles/ircon-recruitment-2026-manager-posts-walk-in.html",
+      "labels": ["recruitment", "ircon", "manager", "walk-in", "2026"]
+    },
+    {
+      "title": "EdCIL Recruitment 2026: 1 Senior Consultant Post Apply Online",
+      "content_file": "articles/edcil-recruitment-2026-senior-consultant-post.html",
+      "labels": ["recruitment", "edcil", "senior-consultant", "noida", "2026"]
+    },
+    {
+      "title": "Belagavi DCC Bank Recruitment 2026: 104 Second Division Clerk, Gun Man, Peon Posts Apply Online",
+      "content_file": "articles/belagavi-dcc-bank-recruitment-2026-clerk-gunman-peon-posts.html",
+      "labels": ["recruitment", "dcc-bank", "clerk", "karnataka", "2026"]
+    },
+    {
+      "title": "NMDC Steel Limited Recruitment 2026: 102 Executive Trainee Posts Apply Online",
+      "content_file": "articles/nmdc-steel-limited-recruitment-2026-executive-trainee-posts.html",
+      "labels": ["recruitment", "nmdc", "executive-trainee", "engineering", "2026"]
+    }
+  ]
+}
