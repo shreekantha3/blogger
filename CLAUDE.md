@@ -2,6 +2,29 @@
 
 Production-grade platform for automated Blogger content creation, publishing, and SEO optimization.
 
+## Knowledge Graph (Graphify)
+
+This project has an integrated **Graphify** knowledge graph for code navigation and exploration. The graph is stored in `graphify-out/` and can be regenerated after code changes.
+
+**Key God Nodes (most connected concepts - architectural hubs):**
+- `get_settings()` - Central configuration (52 edges)
+- `MetaDescriptionOptimizer` - SEO optimization core (49 edges)
+- `AIArticleGenerator` - Content generation facade (44 edges)
+- `BaseProvider` - AI provider abstraction (44 edges)
+- `Publisher` - Publishing orchestration (39 edges)
+
+**Query the graph:**
+```bash
+# Ask questions about the codebase
+graphify query "What calls publish_post()?"
+
+# Find paths between concepts
+graphify path "Publisher" "BloggerClient"
+
+# Explain a module
+graphify explain "SEOAnalyzer"
+```
+
 ## Architecture
 
 Built in phases following clean architecture principles:
