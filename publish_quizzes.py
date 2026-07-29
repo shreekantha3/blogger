@@ -19,6 +19,21 @@ from core.publishing import Publisher
 # Quiz configuration
 QUIZZES = [
     {
+        "file": "indian-constitution-articles-quiz.html",
+        "title": "Indian Constitution Articles Quiz: 25 MCQs for Competitive Exams",
+        "labels": ["quiz", "constitution articles", "kpsc", "upsc", "polity", "fundamental rights"]
+    },
+    {
+        "file": "key-constitution-articles-quiz.html",
+        "title": "Key Constitution Articles Quiz: 25 MCQs on Articles 12-32",
+        "labels": ["quiz", "constitution articles", "fundamental rights", "kpsc", "upsc", "polity"]
+    },
+    {
+        "file": "important-constitution-articles-quiz.html",
+        "title": "Important Constitution Articles Quiz: 25 MCQs for KPSC UPSC",
+        "labels": ["quiz", "constitution articles", "kpsc", "upsc", "polity", "articles 14 19 21 32"]
+    },
+    {
         "file": "indian-constitutional-amendments-essentials-quiz.html",
         "title": "Indian Constitutional Amendments Quiz: Master 25 Essential MCQs for Competitive Exams",
         "labels": ["quiz", "constitutional amendments", "kpsc", "upsc", "polity"]
